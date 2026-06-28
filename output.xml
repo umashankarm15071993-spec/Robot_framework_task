@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.2 on win32)" generated="2026-06-27T16:28:34.704409" rpa="false" schemaversion="5">
+<suite id="s1" name="Task" source="E:\Robot_Framework_task\TestCases\Task.robot">
+<test id="s1-t1" name="Login Test" line="11">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:34.995470" level="INFO">Opening browser 'Chrome' to base url 'https://robotsparebinindustries.com/'.</msg>
+<arg>${Url}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-27T16:28:34.994993" elapsed="2.576297"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-27T16:28:37.572405" elapsed="0.042033"/>
+</kw>
+<kw name="Login Action">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:37.618322" level="INFO">Typing text 'maria' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>maria</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T16:28:37.617306" elapsed="0.209259"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:37.827841" level="INFO">Typing text 'thoushallnotpass' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>thoushallnotpass</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T16:28:37.827138" elapsed="0.123336"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:37.952103" level="INFO">Clicking element 'xpath://button[@type="submit"]'.</msg>
+<arg>xpath://button[@type="submit"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T16:28:37.951224" elapsed="0.075407"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:logout</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-27T16:28:38.027161" elapsed="1.347422"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:39.404082" level="INFO">Element 'id:logout' is displayed.</msg>
+<arg>id:logout</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-27T16:28:39.375166" elapsed="0.029204"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:39.405448" level="INFO">Typing text 'uma' into text field 'id:firstname'.</msg>
+<arg>id:firstname</arg>
+<arg>uma</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T16:28:39.404816" elapsed="0.188399"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:39.594163" level="INFO">Typing text 'shankar' into text field 'id:lastname'.</msg>
+<arg>id:lastname</arg>
+<arg>shankar</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T16:28:39.593626" elapsed="0.135056"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:39.730411" level="INFO">Selecting options from selection list 'id:salestarget' by value 65000.</msg>
+<arg>id:salestarget</arg>
+<arg>65000</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2026-06-27T16:28:39.729620" elapsed="0.138957"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:39.869729" level="INFO">Typing text '4' into text field 'id:salesresult'.</msg>
+<arg>id:salesresult</arg>
+<arg>4</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T16:28:39.869186" elapsed="0.119673"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:39.990520" level="INFO">Clicking element '//button[@type='submit']'.</msg>
+<arg>//button[@type='submit']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T16:28:39.989468" elapsed="0.121219"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//button[normalize-space()='Show performance']</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-27T16:28:40.111247" elapsed="1.441767"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:41.576717" level="INFO">Element 'xpath=//button[normalize-space()='Show performance']' is displayed.</msg>
+<arg>xpath=//button[normalize-space()='Show performance']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-27T16:28:41.553443" elapsed="0.023473"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-27T16:28:41.577647" level="INFO">Clicking element 'id:logout'.</msg>
+<arg>id:logout</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T16:28:41.577233" elapsed="0.114524"/>
+</kw>
+<status status="PASS" start="2026-06-27T16:28:37.616248" elapsed="4.075887"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-27T16:28:41.692895" elapsed="2.219548"/>
+</kw>
+<status status="PASS" start="2026-06-27T16:28:34.993284" elapsed="8.920049"/>
+</test>
+<status status="PASS" start="2026-06-27T16:28:34.707214" elapsed="9.208012"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Task" id="s1" pass="1" fail="0" skip="0">Task</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
